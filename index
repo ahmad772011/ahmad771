@@ -1,0 +1,27 @@
+<html>
+<head>
+<style>
+body {
+ background-image: url("paper.gif");
+}
+
+h1 {
+  color: white;
+  text-align: center;
+}
+
+p {
+  font-family: verdana;
+  font-size: 40px;
+}
+</style>
+</head>
+<body>
+
+<h1>BMW2027</h1>
+<p>سيارات BMW موديل 2027 من المتوقع أن تحمل تطورات مهمة في التصميم والتكنولوجيا والأداء، خصوصاً مع توجه الشركة نحو الجيل الجديد من السيارات الكهربائية، مع استمرار توفير سيارات البنزين والهجينة في عدد من الفئات</p>
+
+</body>
+</html>
+
+
